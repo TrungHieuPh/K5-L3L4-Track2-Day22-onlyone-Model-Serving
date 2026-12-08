@@ -1,4 +1,5 @@
 models/
+llama-bin/
 *.gguf
 *.kld
 results/logs/
